@@ -1,7 +1,5 @@
 # Mapping dynamic morphology of the rivers and its impact on birds species.
-## <html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40">
-
+## Description
 <head>
 
 <meta name=ProgId content=PowerPoint.Slide>
@@ -58,7 +56,7 @@ td
 
 
 
-Description
+
 --
 Rivers are one of the most dynamic ecosystems with monsoons shaping   up local geography along the river courses. This changing river morphology   destroys existing habitats and creates new ones. Birds that primarily depend   on rivers (e.g. Sandbanks, river islands or chapouris, gravely areas) for their lifecycle have adapted to these changing   conditions – responding annually by colonizing fresh habitats.    The   method focuses on identification of habitats for endangered species viz,   Indian Skimmer and Swamp Grass Babbler. The rivers Chambal, Godavari,   Mahanadi, Ganga, Brahmaputra and Kosi   are given importance here.
 
